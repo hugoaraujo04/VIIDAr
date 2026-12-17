@@ -1,0 +1,14 @@
+# Conjunto de dados e descrições de referência (não podem ser redistribuídos)
+webinar_dataset/
+referencias_formatado.json
+paragraphs_webinar.json
+metricas/invide/resultados_especificos/referencias.json
+
+# Ambientes virtuais e arquivos temporários do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Saída de conferência interna dos testes estatísticos
+metricas/testes_estatisticos_friedman_nemenyi/comparacao_dunn.csv

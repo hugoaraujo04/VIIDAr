@@ -1,0 +1,34 @@
+{
+  "n_imagens": 684,
+  "modelo": "clip-flant5-xxl",
+  "sistemas": {
+    "VIIDA": {
+      "media": 0.823591414076543,
+      "desvio_padrao": 0.18193168932141063
+    },
+    "CoV sem pós": {
+      "media": 0.8595195132040838,
+      "desvio_padrao": 0.1610387371428151
+    },
+    "CoV com pós": {
+      "media": 0.8597032556756895,
+      "desvio_padrao": 0.16069940115365094
+    },
+    "CoT": {
+      "media": 0.8570305702020551,
+      "desvio_padrao": 0.15368704020458124
+    },
+    "Few-Shot": {
+      "media": 0.861429745799791,
+      "desvio_padrao": 0.15631706435253456
+    },
+    "Qwen isolado": {
+      "media": 0.9355513380284894,
+      "desvio_padrao": 0.019968328108216343
+    },
+    "Qwen genérico": {
+      "media": 0.9206299551746302,
+      "desvio_padrao": 0.01892413748001013
+    }
+  }
+}

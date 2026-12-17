@@ -1,0 +1,14 @@
+{
+  "etapa": "cot",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "tempo_carregamento_modelo_s": 12.37034606304951,
+  "tempo_total_sem_carregamento_s": 4525.753241083003,
+  "vram_gb": {
+    "modelo_carregado": 6.384526336,
+    "pico_alocado": 8.143745536,
+    "pico_reservado": 8.292139008
+  },
+  "ram_gb": {
+    "pico": 6.073827328
+  }
+}

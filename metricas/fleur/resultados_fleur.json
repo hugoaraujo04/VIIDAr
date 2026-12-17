@@ -1,0 +1,146 @@
+{
+  "n_imagens": 684,
+  "modelo": "liuhaotian/llava-v1.5-13b",
+  "sistemas": {
+    "VIIDA": {
+      "fleur": {
+        "media": 0.7925113432588633,
+        "desvio_padrao": 0.06790446006002607,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      },
+      "reffleur": {
+        "media": 0.6231884872704222,
+        "desvio_padrao": 0.14466819332769534,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      }
+    },
+    "CoV sem pós": {
+      "fleur": {
+        "media": 0.8277325546532347,
+        "desvio_padrao": 0.05657817170756585,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      },
+      "reffleur": {
+        "media": 0.6919772053322597,
+        "desvio_padrao": 0.1457993336106168,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      }
+    },
+    "CoV com pós": {
+      "fleur": {
+        "media": 0.8277989437705592,
+        "desvio_padrao": 0.056592285963040896,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      },
+      "reffleur": {
+        "media": 0.6927519234997487,
+        "desvio_padrao": 0.14542549782081135,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      }
+    },
+    "CoT": {
+      "fleur": {
+        "media": 0.8293592664930556,
+        "desvio_padrao": 0.030525902633745664,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      },
+      "reffleur": {
+        "media": 0.6887082105491593,
+        "desvio_padrao": 0.1364982384825176,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      }
+    },
+    "Few-Shot": {
+      "fleur": {
+        "media": 0.8288677728664108,
+        "desvio_padrao": 0.038733506098318146,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      },
+      "reffleur": {
+        "media": 0.6905049998857822,
+        "desvio_padrao": 0.1376644645648515,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      }
+    },
+    "Qwen isolado": {
+      "fleur": {
+        "media": 0.8419403611567983,
+        "desvio_padrao": 0.013110802421357794,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      },
+      "reffleur": {
+        "media": 0.8248041164108187,
+        "desvio_padrao": 0.02722992565032148,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      }
+    },
+    "Qwen genérico": {
+      "fleur": {
+        "media": 0.838078370568348,
+        "desvio_padrao": 0.014307240911124616,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      },
+      "reffleur": {
+        "media": 0.8198856108369883,
+        "desvio_padrao": 0.02723727172607224,
+        "n_com_nota": 684,
+        "n_fora_do_intervalo": 0,
+        "n_nota_repetida_por_erro": 0,
+        "imagens_fora_do_intervalo": [],
+        "imagens_nota_repetida_por_erro": []
+      }
+    }
+  }
+}

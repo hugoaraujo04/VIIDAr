@@ -1,0 +1,14 @@
+{
+  "etapa": "viida",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "tempo_carregamento_modelo_s": 11.252622631029226,
+  "tempo_total_sem_carregamento_s": 379.8386801329907,
+  "vram_gb": {
+    "modelo_carregado": 1.447768576,
+    "pico_alocado": 1.553050112,
+    "pico_reservado": 1.70917888
+  },
+  "ram_gb": {
+    "pico": 7.156383744
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "n_imagens": 684,
+  "sistemas": {
+    "VIIDA": {
+      "invide": 0.9244284115889267,
+      "invide_mediana": 0.9261508426214309,
+      "syntax_tags_norm": 0.955934690230969,
+      "descr_subj_norm": 0.8696292521964903,
+      "descr_scen_norm": 0.939365639883646,
+      "penalty": 1,
+      "coverage": 0.8572124756335282
+    },
+    "CoV sem pós": {
+      "invide": 0.9342747422027131,
+      "invide_mediana": 0.9362886279165434,
+      "syntax_tags_norm": 0.9579727517883132,
+      "descr_subj_norm": 0.912458737381467,
+      "descr_scen_norm": 0.9272157718567919,
+      "penalty": 0.9999447735737382,
+      "coverage": 0.8737816764132553
+    },
+    "CoV com pós": {
+      "invide": 0.9346838551334709,
+      "invide_mediana": 0.936575192923019,
+      "syntax_tags_norm": 0.9580419422322144,
+      "descr_subj_norm": 0.9127582327516623,
+      "descr_scen_norm": 0.9276760369200683,
+      "penalty": 0.9999430637634091,
+      "coverage": 0.875
+    },
+    "CoT": {
+      "invide": 0.9285845973307117,
+      "invide_mediana": 0.9320437457279562,
+      "syntax_tags_norm": 0.9596651708491768,
+      "descr_subj_norm": 0.904060626341511,
+      "descr_scen_norm": 0.9369410545583017,
+      "penalty": 0.9999072070293257,
+      "coverage": 0.8423489278752436
+    },
+    "Few-Shot": {
+      "invide": 0.9234207973795057,
+      "invide_mediana": 0.9247368052493642,
+      "syntax_tags_norm": 0.9597011455015027,
+      "descr_subj_norm": 0.8851527964229584,
+      "descr_scen_norm": 0.9389209080985597,
+      "penalty": 0.9999958035411745,
+      "coverage": 0.8333333333333333
+    },
+    "Qwen isolado": {
+      "invide": 0.6396355961211475,
+      "invide_mediana": 0.6380699525699525,
+      "syntax_tags_norm": 0.9239948124213759,
+      "descr_subj_norm": 0.6205319557698137,
+      "descr_scen_norm": 0.8331329280626272,
+      "penalty": 0.006921793123850537,
+      "coverage": 0.8135964912280701
+    },
+    "Qwen genérico": {
+      "invide": 0.6430750384377139,
+      "invide_mediana": 0.6432629963694096,
+      "syntax_tags_norm": 0.922173634357249,
+      "descr_subj_norm": 0.6142959541972526,
+      "descr_scen_norm": 0.826006484040924,
+      "penalty": 0.0012909324586409432,
+      "coverage": 0.8516081871345029
+    }
+  }
+}

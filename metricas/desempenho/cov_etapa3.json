@@ -1,0 +1,14 @@
+{
+  "etapa": "cov_etapa3",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "tempo_carregamento_modelo_s": 9.372141562053002,
+  "tempo_total_sem_carregamento_s": 3931.470776604954,
+  "vram_gb": {
+    "modelo_carregado": 6.07567616,
+    "pico_alocado": 7.567356928,
+    "pico_reservado": 7.688159232
+  },
+  "ram_gb": {
+    "pico": 5.057818624
+  }
+}
